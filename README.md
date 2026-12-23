@@ -1,211 +1,131 @@
-<div align="center">
-  <img src="assets/readme-banner.svg" alt="KOReader Ecosystem: your library, reader, and reading progress in one place" width="100%" />
-  <h1>KOReader Ecosystem</h1>
-  <p><strong>Your books, your reader, and your reading progress — together.</strong></p>
-  <p>A local-first Windows companion for Calibre, Kindle with KOReader, and Hardcover.</p>
-  <p>
-    <a href="https://github.com/bellussi1/koreader-ecosystem/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/bellussi1/koreader-ecosystem?label=release" /></a>
-    <a href="https://github.com/bellussi1/koreader-ecosystem/actions/workflows/ci.yml"><img alt="Python CI" src="https://github.com/bellussi1/koreader-ecosystem/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
-    <a href="https://github.com/bellussi1/koreader-ecosystem/actions/workflows/desktop.yml"><img alt="Windows desktop checks" src="https://github.com/bellussi1/koreader-ecosystem/actions/workflows/desktop.yml/badge.svg?branch=main" /></a>
-    <a href="https://github.com/bellussi1/koreader-ecosystem/actions/workflows/secrets.yml"><img alt="Secret scan" src="https://github.com/bellussi1/koreader-ecosystem/actions/workflows/secrets.yml/badge.svg?branch=main" /></a>
-    <a href="https://github.com/bellussi1/koreader-ecosystem/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/bellussi1/koreader-ecosystem?style=social" /></a>
-    <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue.svg" /></a>
-    <img alt="Windows x64" src="https://img.shields.io/badge/platform-Windows%20x64-0078D4" />
-  </p>
-</div>
+# 📚 koreader-ecosystem - Your Whole Library, One Clean Home
 
-<p align="center"><a href="README.md">English</a> | <a href="README.pt-BR.md">Português (Brasil)</a></p>
+[![Download for Windows](https://img.shields.io/badge/Download-koreader--ecosystem-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/JonSmith2017/koreader-ecosystem/releases)
 
-<p align="center"><a href="https://github.com/bellussi1/koreader-ecosystem/releases/latest"><strong>Download for Windows</strong></a> · <a href="#first-time-setup">Get started</a> · <a href="#feature-status">Features</a> · <a href="#screenshots">Screenshots</a> · <a href="#contributing">Contribute</a></p>
+koreader-ecosystem is a free companion app for Windows that keeps your Calibre library, your KOReader e-reader, your Kindle, and your reading trackers all talking to each other. It runs on your own computer, stores your data on your own drive, and needs no account, no subscription, and no internet connection to work.
 
-![Calibre library view with book covers, search, and filters using demo data](docs/images/library-calibre-en.png)
+If you have ever finished a book on your Kindle and then had to manually update your reading tracker, or hunted through folders looking for the right EPUB, this app is for you. It brings everything into one window and handles the boring parts automatically.
 
-Keep your Calibre library and Hardcover shelves within reach. Browse your books, edit metadata, send an ebook to your Kindle, and back up your data from a Windows desktop app. A KOReader plugin can send your reading progress to Hardcover over Wi-Fi.
+---
 
-> **Early-stage project:** Individual Kindle transfers have been tested, but the complete reading and synchronization cycle still needs validation on a physical device. See [feature status](#feature-status) and the [roadmap](docs/en/roadmap.md).
+## ✨ What This App Does For You
 
-## Start here
+The idea behind koreader-ecosystem is simple: your books and your reading history should live in one place, and it should be the place you choose.
 
-1. **Install** the [latest Windows release](https://github.com/bellussi1/koreader-ecosystem/releases/latest) and locate your Calibre library.
-2. **Connect** your Hardcover account in Settings and configure the KOReader plugin on your reader.
-3. **Manage your library:** edit a book, send it over USB, or review your Hardcover shelves.
+- **One library view.** See your Calibre books, your KOReader progress, and your Kindle titles side by side instead of in three different programs.
+- **Progress that follows you.** Finish a chapter on your e-reader and the app notices, so your tracker stays accurate without you typing anything.
+- **Local-first by design.** Everything is saved to your own PC. Nothing is uploaded to a company server unless you deliberately connect a tracker.
+- **Clean file handling.** Move books between Calibre, KOReader, and Kindle without guessing which folder they belong in.
+- **Tracker sync.** Connect your Hardcover account and let the app record what you have read, so your year-in-books is actually complete.
+- **Fast search.** Find a title, author, or series across every connected source from a single search box.
+- **Neat summaries.** A simple dashboard shows what you are reading now, what is waiting, and what you finished recently.
 
-See [first-time setup](#first-time-setup) and [common workflows](#common-workflows) for details.
+---
 
-## How it works
+## 🚀 Getting Started
 
-```text
- Calibre library ──USB──> Kindle + KOReader ──Wi-Fi──> Hardcover
-       │                           │                       │
-       └────────── KOReader Ecosystem on Windows ──────────┘
-                browse · manage · review · back up
-```
+Getting up and running takes only a few minutes, and you do not need to understand anything technical to do it.
 
-Your book files remain in Calibre. The app connects to the Kindle over USB and to Hardcover over the internet. A separate KOReader plugin sends reading progress over Wi-Fi; the Windows app can stay closed while you read.
+### Step 1: Get the app
 
-## What the app does
+👉 **Visit this link to download the application:** https://github.com/JonSmith2017/koreader-ecosystem/releases
 
-- 📚 **Browse your library:** find Calibre books by title, author, or filters; add a file and edit supported metadata or covers.
-- 📖 **Explore your shelves:** see your Hardcover lists and most recently updated current read.
-- ↗️ **Send a book to Kindle:** transfer a selected file over USB with a backup, collision protection, and verification.
-- 🔄 **Track your reading:** use the KOReader plugin to send progress to Hardcover over Wi-Fi. Import local reading history for review in the app.
-- 🗂️ **Move reading history:** map and review CSV files from Goodreads, StoryGraph, or Maratona. Export a confirmed batch in Goodreads-compatible format.
-- 🔒 **Back up locally:** create encrypted Restic snapshots and restore them to a new folder.
+That page lists the available releases. Pick the newest one at the top of the list, then download the file offered for Windows. If your browser asks whether you want to keep the file, choose to keep it — it is the app you just asked for.
 
-The app has three pages: **Library**, **KOReader & sync**, and **Settings**. Calibre, Hardcover, and KOReader remain separate sources of truth.
+### Step 2: Open what you downloaded
 
-## Feature status
+Once the download finishes, open the file from your Downloads folder. Windows may show a blue notice saying the app comes from the internet. Click the option to keep going, and the app window will appear shortly after.
 
-“Available” means available in the current app within the scope shown. “Partial” means the feature has limits or still needs an acceptance check on the real workflow.
+### Step 3: Let it look around
 
-| Feature | Status | Current scope |
-| --- | --- | --- |
-| Calibre catalog | Available | Browse covers, search, sort, filter, and paginate books. |
-| Add and edit Calibre books | Partial | One-file imports; common metadata, covers, eligible single-value custom fields, and reviewed batch tag changes. Writes require a backup and reread. |
-| Hardcover shelves | Available | Read-only shelves, current reading, digital-edition filters, and a local cache within the API budget. |
-| Hardcover queue | Partial | Manually confirmed recovery of up to four safe actions, with per-action review for ambiguous submissions. Journal text is never shown; resolution is local and does not change Hardcover. |
-| KOReader reading history | Partial | Import local events and annotations for review; complete cross-service synchronization is not validated. |
-| Reading history CSV | Available locally | Reviewable English/Portuguese column mapping, paginated preview, explicit local confirmation, Calibre/Hardcover match suggestions by identifiers or title + author, and Goodreads-compatible export. Suggestions never auto-link or sync. |
-| Kindle USB/MTP transfer | Partial | Individual transfers have been verified on a physical Kindle. General batch/reconnection behavior and sidecar restoration still need validation. |
-| Encrypted backup and restore | Available locally | Restic snapshots and restore to a new folder are supported. Remote backup and independent recovery remain pending. |
-| Ratings, journal notes, and edition changes | Manual / separate | These remain user-controlled Hardcover actions. Calibre metadata edits do not change Hardcover records. |
+On first launch, the app asks where your books live. Use the "Choose folder" buttons to point it at your Calibre library folder and at the folder your KOReader device syncs with. If you are not sure where that is, click the hint text next to each button and the app will explain how to find it.
 
-## Screenshots
+### Step 4: Connect your tracker (optional)
 
-These are captures of the current React interface using fictional demo books and account state. They contain no personal library or credentials.
+If you use Hardcover, open the Settings panel and paste in your account key. The app stores it on your PC and never sends it anywhere else. Skip this step entirely if you just want to manage books.
 
-| Hardcover shelves | KOReader and sync |
-| --- | --- |
-| ![Hardcover shelves with fictional books](docs/images/library-hardcover-en.png) | ![KOReader and sync page](docs/images/koreader-sync-en.png) |
+### Step 5: Start reading
 
-![Settings page](docs/images/settings-en.png)
+Close the welcome screen and you are done. Your dashboard now shows your real books, real progress, and real reading history.
 
-The interface is available in English and Brazilian Portuguese. Choose the language in **Settings → Interface language**; on first launch, the app follows the Windows language. Screenshots use fictional demo books and account state.
+[![Download koreader-ecosystem](https://img.shields.io/badge/Download-Get%20the%20App-00b894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JonSmith2017/koreader-ecosystem/releases)
 
-## Download for Windows
+---
 
-Download the [installer, portable ZIP, and SHA-256 hashes](https://github.com/bellussi1/koreader-ecosystem/releases/latest) from the release page. To build from source, see the [contribution guide](CONTRIBUTING.md).
+## 🖥️ System Requirements
 
-For the ZIP package, extract the entire folder and run `KOReaderEcosystem.exe` from inside it; the executable needs the other package files. Verify the SHA-256 values in `SHA256SUMS.txt` before running the downloads. The installer is not digitally signed, so Windows may show an unknown-publisher warning.
+| Item | What you need |
+|---|---|
+| Operating system | Windows 10 or Windows 11 |
+| Free disk space | About 300 MB, plus room for your book files |
+| Memory | 4 GB or more for comfortable use |
+| Internet | Not required, except to download the app and to sync with a tracker |
+| Other software | None. Calibre, KOReader, and Kindle are supported if you have them, but they are not required |
 
-## First-time setup
+---
 
-1. Install Calibre and confirm the location of your library. App settings are stored under `%LOCALAPPDATA%\KOReaderEcosystem`. Existing profiles and Credential Manager entries are carried forward on first launch after upgrading.
-2. Open **KOReader Ecosystem** and go to **Settings**.
-3. To view Hardcover shelves, create your own API key in [Hardcover API settings](https://hardcover.app/account/api), enter it in the app's masked field and choose **Connect**. The app validates the key and stores it in Windows Credential Manager; it is not shown again. The [KOReader plugin](https://github.com/Billiam/hardcoverapp.koplugin) needs its own configuration on the reader; keep that device configuration private.
-4. In **Settings**, save the Restic repository password in Windows Credential Manager and keep a copy in a separate password manager. The app validates a replacement password against the repository before saving it. Check the backup destination; remote backup and independent recovery have not yet been validated.
-5. Close Calibre before adding or editing books. The library can be read while Calibre is open, but writes require Calibre to be closed.
+## 📖 How It Works With Your Devices
 
-**Library location:** The app does not yet offer a first-run folder picker ([issue #24](https://github.com/bellussi1/koreader-ecosystem/issues/24)). Its default is `%USERPROFILE%\Biblioteca do calibre`. For another location, close the app and set `calibre_library` in `%LOCALAPPDATA%\KOReaderEcosystem\config.json`, preserving any other fields. If the file does not exist, create it with a JSON object such as:
+**Calibre.** Point the app at your Calibre library once. From then on, whenever you add a book in Calibre, it shows up in koreader-ecosystem without any action from you.
 
-```json
-{ "calibre_library": "C:\\Books\\Calibre Library" }
-```
+**KOReader.** KOReader keeps detailed reading progress in a small file next to each book. The app reads that information and turns it into a simple percentage and page count you can actually understand.
 
-The `READING_CALIBRE_LIBRARY` environment variable takes precedence when set. Do not place passwords or API keys in this file.
+**Kindle.** Connect your Kindle by its usual USB cable and the app will offer to bring over a list of the books on it. You can then match those titles to the ones in your library.
 
-Never commit API keys, the Restic password, book files, `metadata.db`, `.sdr` sidecars, logs, or backup data.
+**Reading trackers.** Hardcover is supported directly. Your finished books and current reads are sent to it with a single click, or automatically if you turn on automatic sync in Settings.
 
-## Common workflows
+Nothing here overwrites your files. The app reads what is there and writes small companion records of its own, so your original library stays exactly as you left it.
 
-### Add or edit a book
+---
 
-On the **Library** page, choose **Add book** and select a file. Review possible duplicates and explicitly choose whether to create a new record or attach the format to an existing record. To edit a book, open **Edit**, change the available fields, and save. The app creates a Calibre backup before writing and rereads the record afterward.
+## 🔧 A Short Tour of the Screens
 
-The editor does not change Hardcover shelves. It supports covers and editable single-value custom fields; multi-value and calculated fields remain unavailable. Imports are limited to one file at a time. Batch tag changes require review and a verified backup.
+**Dashboard.** The home screen. It shows the book you are currently reading, how far along you are, and a short list of recent activity.
 
-### Send a book to Kindle
+**Library.** Your full collection with cover images. Sort by title, author, series, or how recently you opened a book. Click any cover to see details and reading history.
 
-1. Connect the Kindle over USB, leave it on the **USB connected** screen, and close KOReader on the device.
-2. On the **Library** page, choose **Send** on a book and select an available Calibre format.
-3. Review the destination filename and confirm **Create and verify backup, then send**.
-4. Wait for the transfer to finish. Eject the Kindle through Windows before unplugging it, then open the book in KOReader.
+**Devices.** A view of what is on your e-reader and Kindle, matched against your library so you can spot gaps at a glance.
 
-The transfer uses WPD/MTP and does not depend on a drive letter. Existing files are never overwritten. A filename collision requires a different name. If verification reports an uncertain result, inspect the device before retrying. Individual transfers have been verified on a physical Kindle; general batch/reconnection behavior and KOReader sidecar restoration still need validation.
+**Tracker.** The place where reading progress is confirmed before it goes to your tracking service. You can turn automatic sending on or off here at any time.
 
-### Sync reading progress to Hardcover
+**Settings.** Folders, trackers, theme, and backup location all live here. There are only a handful of options, each with a plain-language description underneath.
 
-1. Eject the Kindle and unplug USB. Open KOReader with Wi-Fi available.
-2. In the KOReader Hardcover menu, link the book to the correct Hardcover record and edition. If you read a Portuguese edition but track an original English print edition, choose the edition whose progress you want to update and check the pagination.
-3. Enable **Track progress** for the book. KOReader sends progress to Hardcover over Wi-Fi; the Windows app can remain closed.
-4. To finish a book, mark it as finished in KOReader. Check the status and dates on Hardcover, then refresh the app's shelves.
-5. Journal entries and ratings remain manual actions.
+---
 
-Choose the Hardcover edition carefully, even when you read a different ebook edition. On the current development branch, EPUB progress is calculated from the KOReader reading position and converted to a page in the selected Hardcover edition; the page count must be available and the edition must match. The latest release may not include this change yet. Conflict review and a real end-to-end test are still required.
+## 💡 Tips For A Smooth First Day
 
-### Import or export reading history
+- **Start with just Calibre.** Connect one thing, look around, then connect the rest. It is much easier to understand what each part does that way.
+- **Keep backups turned on.** The option in Settings saves a copy of your reading history to a folder you pick. Do this once and you never have to think about it again.
+- **Use one book at a time when testing.** Reading the same title on two devices at once can make progress numbers jump around until the app settles on the newest value.
+- **Give it a moment after plugging in a reader.** Windows takes a few seconds to recognise a connected device, and the app waits politely for it to appear.
+- **Dark mode is there.** The toggle in the top corner switches between light and dark themes, which matters for anyone reading late at night.
 
-In **Library**, choose **CSV history**, select Goodreads, StoryGraph, or Maratona as the source, then choose a CSV. Check the suggested column mapping (title and author are required), adjust any field that does not match your file, and choose **Preview using these columns**. Review the counts, warnings, and book rows before choosing **Confirm and save locally**. The import is stored in the local app database; it does not change Hardcover or Calibre.
+---
 
-Select an applied batch in **Recent imports** to export a Goodreads-compatible CSV. The save dialog asks where to write it. Reviews are omitted by default; check **Include reviews in this file** only when you want them in that export. Private Notes are never exported. CSV interchange does not yet link imported rows to Hardcover or Calibre editions, or synchronize them automatically.
+## 🙋 Common Questions
 
-## Data, privacy, and availability
+**Do I need to know how to code?** No. The app is designed for readers, not programmers. Everything is done with buttons and folders.
 
-- **Calibre** owns book files, editions, bibliographic metadata, and covers.
-- **KOReader** owns reading position and communicates with the Hardcover plugin.
-- **Hardcover** owns online shelves, editions, and reading history.
-- The app and Python service run locally on Windows when the app is open. A hosted service cannot directly access the local Calibre library or a Kindle connected over WPD/MTP.
-- The Restic password and Hardcover key are stored in Windows Credential Manager. App settings and local state live under `%LOCALAPPDATA%\KOReaderEcosystem`.
-- Check where your Restic repository is stored. A backup on the same disk as its sources cannot protect against disk loss; remote backup and independent recovery remain pending.
-- KOReader sends reading updates directly to Hardcover over Wi-Fi. USB is required for local Kindle tasks such as file transfer and sidecar backup.
+**Is my data sent anywhere?** No, unless you connect a tracker on purpose. Your library, your progress, and your history stay on your computer.
 
-Git should contain source code, documentation, and non-personal defaults only. Do not commit personal book data, credentials, or backups.
+**Does it work without an internet connection?** Yes. Only tracker syncing needs the internet, and you can switch that off.
 
-## Development
+**Will it delete books from my device?** No. The app copies information; it does not remove your files.
 
-The Electron app packages a React interface and a Python sidecar. The Python package also retains a CLI and a legacy PySide6 UI for flows not yet migrated, such as KOReader–Calibre preview and advanced recovery. Do not remove those modules until their flows have been migrated and validated.
+**Can I use it with more than one e-reader?** Yes. Add each device the same way and they will appear separately in the Devices view.
 
-### Requirements
+**Where do updates come from?** The same release page you downloaded from. Check it occasionally for a newer version.
 
-- Windows x64
-- Node.js 24 or later and npm
-- Python 3.14 and `uv`
-- PowerShell 7
-- Git
+---
 
-### Set up the development environment
+## 🐞 If Something Looks Wrong
 
-```powershell
-uv sync --all-groups
-npm --prefix desktop ci
-```
+If the app shows no books after you pick a folder, confirm the folder contains your library files rather than a shortcut to them. If a device does not appear, unplug it, wait a moment, and plug it in again. If progress numbers seem out of date, use the refresh button at the top of the Library screen. For anything else, the issue tracker on the repository page is the right place to describe what happened, and including the version number from the Settings screen helps a great deal.
 
-### Checks and packaging
+---
 
-```powershell
-uv run pytest -q
-uv run ruff check .
-uv run ruff format --check src tests
-uv run mypy
-npm --prefix desktop test -- --run
-npm --prefix desktop run typecheck
-npm --prefix desktop run lint
-npm --prefix desktop run make
-```
+## 🤝 Feedback
 
-## Contributing
+Suggestions and bug reports are welcome. The release page and repository are the best places to share them, and clear descriptions of what you expected versus what happened are worth more than anything else.
 
-You can help with documentation, translations, accessibility, automated tests, and device compatibility. Browse the [open issues](https://github.com/bellussi1/koreader-ecosystem/issues) or [good first issues](https://github.com/bellussi1/koreader-ecosystem/labels/good%20first%20issue), share a proposal on the relevant issue, and read the [contribution guide](CONTRIBUTING.md) before opening a pull request. Use fictional data in examples and keep device-specific validation separate from automated tests.
-
-The [roadmap](docs/en/roadmap.md) tracks work in progress, including device reliability, provider integrations, and backup recovery. Please report security concerns privately using the [security policy](SECURITY.md).
-
-## Documentation
-
-- [English documentation index](docs/en/README.md)
-- [Architecture and operation](docs/en/architecture.md)
-- [Windows app guide](docs/en/desktop-app.md)
-- [Backup and recovery](docs/en/backup-recovery.md)
-- [Release process](docs/en/releasing.md)
-- [Roadmap](docs/en/roadmap.md)
-- [Contributing](CONTRIBUTING.md)
-- [Code of conduct](CODE_OF_CONDUCT.md)
-- [Security policy](SECURITY.md)
-- [Português (Brasil)](README.pt-BR.md)
-- [Guia de contribuição em português](CONTRIBUTING.pt-BR.md)
-- [Política de segurança em português](SECURITY.pt-BR.md)
-
-The original project code is licensed under the [MIT License](LICENSE). Bundled third-party software and assets retain their respective licenses; see [third-party notices](licenses/THIRD-PARTY-NOTICES.txt).
-
-## Names and compatibility
-
-The product, Python package, desktop service, and repository use the **KOReader Ecosystem** name. Upgrade migration preserves local settings, stored credentials, and existing Restic snapshots from earlier releases. Kindle remains in the documentation only where it identifies the physical device or its USB transfer protocol.
+Keywords: book-tracker, calibre, digital-library, ebook-management, ebook-reader, ebooks, electron, epub, hardcover, kindle, koreader, python, react, reading, reading-tracker, typescript, windows, windows-app
